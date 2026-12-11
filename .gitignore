@@ -1,0 +1,46 @@
+# Local builds and tools
+dist/
+node_modules/
+coverage/
+*.log
+.DS_Store
+.idea/
+.vscode/
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+.envrc
+.npmrc
+.netrc
+.ssh/
+.aws/
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+credentials*.json
+secrets*.json
+
+# Working documents and exports
+internal/
+private/
+screenshots/
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+*.zip
+*.tar
+*.gz
+*.bak
+*.sql
+*.sqlite*
+public/documents/*
+!public/documents/equipment-brief.txt
